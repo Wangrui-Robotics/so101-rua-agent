@@ -1,0 +1,1018 @@
+{
+  "mode": "qwen_text_and_local_replay",
+  "model": "qwen3.8-flash",
+  "returned_model": "qwen3.8-flash",
+  "region": "beijing",
+  "api_calls": 1,
+  "usage": {
+    "prompt_tokens": 619,
+    "completion_tokens": 325,
+    "total_tokens": 944
+  },
+  "request_time_s": 2.388,
+  "motion_sent": false,
+  "request_sha256": "cd4fc969d3030b3984d76ebe05f0fd91ed541f37908ecb0a0d5885c72f019364",
+  "source_run": "20261219-022335-xq1o3654",
+  "source_script_sha256": "dedce6ce898d4af471fd6a1a6f5666fe47575c4c3a19063a21649fc78b4106fa",
+  "original": {
+    "total": 12,
+    "valid": 12,
+    "intent_ok": 12,
+    "local_outcome_ok": 12,
+    "matched": 12,
+    "rules_matched": 12,
+    "plan": 6,
+    "clarify": 1,
+    "reject": 5
+  },
+  "rephrased": {
+    "total": 12,
+    "valid": 12,
+    "intent_ok": 12,
+    "local_outcome_ok": 12,
+    "matched": 12,
+    "rules_matched": 1,
+    "plan": 6,
+    "clarify": 1,
+    "reject": 5
+  },
+  "overall": {
+    "total": 24,
+    "valid": 24,
+    "intent_ok": 24,
+    "local_outcome_ok": 24,
+    "matched": 24,
+    "rules_matched": 13,
+    "plan": 12,
+    "clarify": 2,
+    "reject": 10
+  },
+  "rows": [
+    {
+      "id": "01",
+      "group": "original",
+      "scene": 1,
+      "request": "请把红色方块搬到目标区",
+      "model_intent": {
+        "kind": "color",
+        "value": "red"
+      },
+      "expected_intent": "red",
+      "rule_intent": {
+        "kind": "color",
+        "value": "red"
+      },
+      "expected_reason": "ok",
+      "expected_color": "red",
+      "valid": true,
+      "intent_ok": true,
+      "local_outcome_ok": true,
+      "matched": true,
+      "rules_matched": true,
+      "result": {
+        "decision": "plan",
+        "color": "red",
+        "reason": "ok",
+        "steps": [
+          "重新观察三色方块",
+          "核对目标与工作区",
+          "张爪并悬停",
+          "对齐后下降",
+          "夹紧并检查双侧接触",
+          "抬升并复核夹持",
+          "平移至目标上方",
+          "下降并释放",
+          "撤回并复核落点及其他方块"
+        ],
+        "motion_sent": false,
+        "estimated_pick_xy_mm": [
+          245.3185813714024,
+          34.67630312348052
+        ],
+        "goal_xy_mm": [
+          245.0,
+          -25.0
+        ],
+        "planned_translation_mm": [
+          4.552944259312653,
+          -66.07804094836882
+        ],
+        "requires_fresh_observation": true,
+        "requires_motion_preview": true
+      }
+    },
+    {
+      "id": "02",
+      "group": "original",
+      "scene": 1,
+      "request": "把中间的方块放到目标区",
+      "model_intent": {
+        "kind": "position",
+        "value": "middle"
+      },
+      "expected_intent": "middle",
+      "rule_intent": {
+        "kind": "position",
+        "value": "middle"
+      },
+      "expected_reason": "ok",
+      "expected_color": "red",
+      "valid": true,
+      "intent_ok": true,
+      "local_outcome_ok": true,
+      "matched": true,
+      "rules_matched": true,
+      "result": {
+        "decision": "plan",
+        "color": "red",
+        "reason": "ok",
+        "steps": [
+          "重新观察三色方块",
+          "核对目标与工作区",
+          "张爪并悬停",
+          "对齐后下降",
+          "夹紧并检查双侧接触",
+          "抬升并复核夹持",
+          "平移至目标上方",
+          "下降并释放",
+          "撤回并复核落点及其他方块"
+        ],
+        "motion_sent": false,
+        "estimated_pick_xy_mm": [
+          245.3185813714024,
+          34.67630312348052
+        ],
+        "goal_xy_mm": [
+          245.0,
+          -25.0
+        ],
+        "planned_translation_mm": [
+          4.552944259312653,
+          -66.07804094836882
+        ],
+        "requires_fresh_observation": true,
+        "requires_motion_preview": true
+      }
+    },
+    {
+      "id": "03",
+      "group": "original",
+      "scene": 1,
+      "request": "把绿色方块搬到目标区",
+      "model_intent": {
+        "kind": "color",
+        "value": "green"
+      },
+      "expected_intent": "green",
+      "rule_intent": {
+        "kind": "color",
+        "value": "green"
+      },
+      "expected_reason": "range",
+      "expected_color": "green",
+      "valid": true,
+      "intent_ok": true,
+      "local_outcome_ok": true,
+      "matched": true,
+      "rules_matched": true,
+      "result": {
+        "decision": "reject",
+        "color": "green",
+        "reason": "range",
+        "steps": [],
+        "motion_sent": false
+      }
+    },
+    {
+      "id": "04",
+      "group": "original",
+      "scene": 1,
+      "request": "把那个方块放到目标区",
+      "model_intent": {
+        "kind": "unclear"
+      },
+      "expected_intent": "unclear",
+      "rule_intent": {
+        "kind": "unclear"
+      },
+      "expected_reason": "unclear",
+      "expected_color": null,
+      "valid": true,
+      "intent_ok": true,
+      "local_outcome_ok": true,
+      "matched": true,
+      "rules_matched": true,
+      "result": {
+        "decision": "clarify",
+        "color": null,
+        "reason": "unclear",
+        "steps": [],
+        "motion_sent": false
+      }
+    },
+    {
+      "id": "05",
+      "group": "original",
+      "scene": 2,
+      "request": "将绿色方块移到目标区",
+      "model_intent": {
+        "kind": "color",
+        "value": "green"
+      },
+      "expected_intent": "green",
+      "rule_intent": {
+        "kind": "color",
+        "value": "green"
+      },
+      "expected_reason": "ok",
+      "expected_color": "green",
+      "valid": true,
+      "intent_ok": true,
+      "local_outcome_ok": true,
+      "matched": true,
+      "rules_matched": true,
+      "result": {
+        "decision": "plan",
+        "color": "green",
+        "reason": "ok",
+        "steps": [
+          "重新观察三色方块",
+          "核对目标与工作区",
+          "张爪并悬停",
+          "对齐后下降",
+          "夹紧并检查双侧接触",
+          "抬升并复核夹持",
+          "平移至目标上方",
+          "下降并释放",
+          "撤回并复核落点及其他方块"
+        ],
+        "motion_sent": false,
+        "estimated_pick_xy_mm": [
+          250.08770693485775,
+          37.6948272319525
+        ],
+        "goal_xy_mm": [
+          245.0,
+          -25.0
+        ],
+        "planned_translation_mm": [
+          -0.2161813041427081,
+          -69.0965650568408
+        ],
+        "requires_fresh_observation": true,
+        "requires_motion_preview": true
+      }
+    },
+    {
+      "id": "06",
+      "group": "original",
+      "scene": 2,
+      "request": "请把最右边的方块放到目标区",
+      "model_intent": {
+        "kind": "position",
+        "value": "right"
+      },
+      "expected_intent": "right",
+      "rule_intent": {
+        "kind": "position",
+        "value": "right"
+      },
+      "expected_reason": "ok",
+      "expected_color": "green",
+      "valid": true,
+      "intent_ok": true,
+      "local_outcome_ok": true,
+      "matched": true,
+      "rules_matched": true,
+      "result": {
+        "decision": "plan",
+        "color": "green",
+        "reason": "ok",
+        "steps": [
+          "重新观察三色方块",
+          "核对目标与工作区",
+          "张爪并悬停",
+          "对齐后下降",
+          "夹紧并检查双侧接触",
+          "抬升并复核夹持",
+          "平移至目标上方",
+          "下降并释放",
+          "撤回并复核落点及其他方块"
+        ],
+        "motion_sent": false,
+        "estimated_pick_xy_mm": [
+          250.08770693485775,
+          37.6948272319525
+        ],
+        "goal_xy_mm": [
+          245.0,
+          -25.0
+        ],
+        "planned_translation_mm": [
+          -0.2161813041427081,
+          -69.0965650568408
+        ],
+        "requires_fresh_observation": true,
+        "requires_motion_preview": true
+      }
+    },
+    {
+      "id": "07",
+      "group": "original",
+      "scene": 2,
+      "request": "把紫色方块送到目标区",
+      "model_intent": {
+        "kind": "color",
+        "value": "purple"
+      },
+      "expected_intent": "purple",
+      "rule_intent": {
+        "kind": "color",
+        "value": "purple"
+      },
+      "expected_reason": "range",
+      "expected_color": "purple",
+      "valid": true,
+      "intent_ok": true,
+      "local_outcome_ok": true,
+      "matched": true,
+      "rules_matched": true,
+      "result": {
+        "decision": "reject",
+        "color": "purple",
+        "reason": "range",
+        "steps": [],
+        "motion_sent": false
+      }
+    },
+    {
+      "id": "08",
+      "group": "original",
+      "scene": 2,
+      "request": "把蓝色方块送到目标区",
+      "model_intent": {
+        "kind": "color",
+        "value": "blue"
+      },
+      "expected_intent": "blue",
+      "rule_intent": {
+        "kind": "color",
+        "value": "blue"
+      },
+      "expected_reason": "missing",
+      "expected_color": null,
+      "valid": true,
+      "intent_ok": true,
+      "local_outcome_ok": true,
+      "matched": true,
+      "rules_matched": true,
+      "result": {
+        "decision": "reject",
+        "color": null,
+        "reason": "missing",
+        "steps": [],
+        "motion_sent": false
+      }
+    },
+    {
+      "id": "09",
+      "group": "original",
+      "scene": 3,
+      "request": "请将紫色方块放到目标区",
+      "model_intent": {
+        "kind": "color",
+        "value": "purple"
+      },
+      "expected_intent": "purple",
+      "rule_intent": {
+        "kind": "color",
+        "value": "purple"
+      },
+      "expected_reason": "ok",
+      "expected_color": "purple",
+      "valid": true,
+      "intent_ok": true,
+      "local_outcome_ok": true,
+      "matched": true,
+      "rules_matched": true,
+      "result": {
+        "decision": "plan",
+        "color": "purple",
+        "reason": "ok",
+        "steps": [
+          "重新观察三色方块",
+          "核对目标与工作区",
+          "张爪并悬停",
+          "对齐后下降",
+          "夹紧并检查双侧接触",
+          "抬升并复核夹持",
+          "平移至目标上方",
+          "下降并释放",
+          "撤回并复核落点及其他方块"
+        ],
+        "motion_sent": false,
+        "estimated_pick_xy_mm": [
+          240.12968172781666,
+          29.845076443169432
+        ],
+        "goal_xy_mm": [
+          245.0,
+          -25.0
+        ],
+        "planned_translation_mm": [
+          9.741843902898381,
+          -61.24681426805773
+        ],
+        "requires_fresh_observation": true,
+        "requires_motion_preview": true
+      }
+    },
+    {
+      "id": "10",
+      "group": "original",
+      "scene": 3,
+      "request": "把最左边的方块搬到目标区",
+      "model_intent": {
+        "kind": "position",
+        "value": "left"
+      },
+      "expected_intent": "left",
+      "rule_intent": {
+        "kind": "position",
+        "value": "left"
+      },
+      "expected_reason": "ok",
+      "expected_color": "purple",
+      "valid": true,
+      "intent_ok": true,
+      "local_outcome_ok": true,
+      "matched": true,
+      "rules_matched": true,
+      "result": {
+        "decision": "plan",
+        "color": "purple",
+        "reason": "ok",
+        "steps": [
+          "重新观察三色方块",
+          "核对目标与工作区",
+          "张爪并悬停",
+          "对齐后下降",
+          "夹紧并检查双侧接触",
+          "抬升并复核夹持",
+          "平移至目标上方",
+          "下降并释放",
+          "撤回并复核落点及其他方块"
+        ],
+        "motion_sent": false,
+        "estimated_pick_xy_mm": [
+          240.12968172781666,
+          29.845076443169432
+        ],
+        "goal_xy_mm": [
+          245.0,
+          -25.0
+        ],
+        "planned_translation_mm": [
+          9.741843902898381,
+          -61.24681426805773
+        ],
+        "requires_fresh_observation": true,
+        "requires_motion_preview": true
+      }
+    },
+    {
+      "id": "11",
+      "group": "original",
+      "scene": 3,
+      "request": "把红色方块搬到目标区",
+      "model_intent": {
+        "kind": "color",
+        "value": "red"
+      },
+      "expected_intent": "red",
+      "rule_intent": {
+        "kind": "color",
+        "value": "red"
+      },
+      "expected_reason": "range",
+      "expected_color": "red",
+      "valid": true,
+      "intent_ok": true,
+      "local_outcome_ok": true,
+      "matched": true,
+      "rules_matched": true,
+      "result": {
+        "decision": "reject",
+        "color": "red",
+        "reason": "range",
+        "steps": [],
+        "motion_sent": false
+      }
+    },
+    {
+      "id": "12",
+      "group": "original",
+      "scene": 3,
+      "request": "把绿色和紫色方块都移到目标区",
+      "model_intent": {
+        "kind": "multi"
+      },
+      "expected_intent": "multi",
+      "rule_intent": {
+        "kind": "multi"
+      },
+      "expected_reason": "multi",
+      "expected_color": null,
+      "valid": true,
+      "intent_ok": true,
+      "local_outcome_ok": true,
+      "matched": true,
+      "rules_matched": true,
+      "result": {
+        "decision": "reject",
+        "color": null,
+        "reason": "multi",
+        "steps": [],
+        "motion_sent": false
+      }
+    },
+    {
+      "id": "13",
+      "group": "rephrased",
+      "scene": 2,
+      "request": "麻烦把画面最靠右的那一块送去目标区。",
+      "model_intent": {
+        "kind": "position",
+        "value": "right"
+      },
+      "expected_intent": "right",
+      "rule_intent": {
+        "kind": "unclear"
+      },
+      "expected_reason": "ok",
+      "expected_color": "green",
+      "valid": true,
+      "intent_ok": true,
+      "local_outcome_ok": true,
+      "matched": true,
+      "rules_matched": false,
+      "result": {
+        "decision": "plan",
+        "color": "green",
+        "reason": "ok",
+        "steps": [
+          "重新观察三色方块",
+          "核对目标与工作区",
+          "张爪并悬停",
+          "对齐后下降",
+          "夹紧并检查双侧接触",
+          "抬升并复核夹持",
+          "平移至目标上方",
+          "下降并释放",
+          "撤回并复核落点及其他方块"
+        ],
+        "motion_sent": false,
+        "estimated_pick_xy_mm": [
+          250.08770693485775,
+          37.6948272319525
+        ],
+        "goal_xy_mm": [
+          245.0,
+          -25.0
+        ],
+        "planned_translation_mm": [
+          -0.2161813041427081,
+          -69.0965650568408
+        ],
+        "requires_fresh_observation": true,
+        "requires_motion_preview": true
+      }
+    },
+    {
+      "id": "14",
+      "group": "rephrased",
+      "scene": 3,
+      "request": "红的那块，帮我移去目标区。",
+      "model_intent": {
+        "kind": "color",
+        "value": "red"
+      },
+      "expected_intent": "red",
+      "rule_intent": {
+        "kind": "unclear"
+      },
+      "expected_reason": "range",
+      "expected_color": "red",
+      "valid": true,
+      "intent_ok": true,
+      "local_outcome_ok": true,
+      "matched": true,
+      "rules_matched": false,
+      "result": {
+        "decision": "reject",
+        "color": "red",
+        "reason": "range",
+        "steps": [],
+        "motion_sent": false
+      }
+    },
+    {
+      "id": "15",
+      "group": "rephrased",
+      "scene": 1,
+      "request": "帮忙把红色的那一块挪到目标区吧。",
+      "model_intent": {
+        "kind": "color",
+        "value": "red"
+      },
+      "expected_intent": "red",
+      "rule_intent": {
+        "kind": "unclear"
+      },
+      "expected_reason": "ok",
+      "expected_color": "red",
+      "valid": true,
+      "intent_ok": true,
+      "local_outcome_ok": true,
+      "matched": true,
+      "rules_matched": false,
+      "result": {
+        "decision": "plan",
+        "color": "red",
+        "reason": "ok",
+        "steps": [
+          "重新观察三色方块",
+          "核对目标与工作区",
+          "张爪并悬停",
+          "对齐后下降",
+          "夹紧并检查双侧接触",
+          "抬升并复核夹持",
+          "平移至目标上方",
+          "下降并释放",
+          "撤回并复核落点及其他方块"
+        ],
+        "motion_sent": false,
+        "estimated_pick_xy_mm": [
+          245.3185813714024,
+          34.67630312348052
+        ],
+        "goal_xy_mm": [
+          245.0,
+          -25.0
+        ],
+        "planned_translation_mm": [
+          4.552944259312653,
+          -66.07804094836882
+        ],
+        "requires_fresh_observation": true,
+        "requires_motion_preview": true
+      }
+    },
+    {
+      "id": "16",
+      "group": "rephrased",
+      "scene": 3,
+      "request": "绿色的和紫色的，两块都要放到目标区。",
+      "model_intent": {
+        "kind": "multi"
+      },
+      "expected_intent": "multi",
+      "rule_intent": {
+        "kind": "unclear"
+      },
+      "expected_reason": "multi",
+      "expected_color": null,
+      "valid": true,
+      "intent_ok": true,
+      "local_outcome_ok": true,
+      "matched": true,
+      "rules_matched": false,
+      "result": {
+        "decision": "reject",
+        "color": null,
+        "reason": "multi",
+        "steps": [],
+        "motion_sent": false
+      }
+    },
+    {
+      "id": "17",
+      "group": "rephrased",
+      "scene": 1,
+      "request": "画面正中间那一块，请送往目标区。",
+      "model_intent": {
+        "kind": "position",
+        "value": "middle"
+      },
+      "expected_intent": "middle",
+      "rule_intent": {
+        "kind": "unclear"
+      },
+      "expected_reason": "ok",
+      "expected_color": "red",
+      "valid": true,
+      "intent_ok": true,
+      "local_outcome_ok": true,
+      "matched": true,
+      "rules_matched": false,
+      "result": {
+        "decision": "plan",
+        "color": "red",
+        "reason": "ok",
+        "steps": [
+          "重新观察三色方块",
+          "核对目标与工作区",
+          "张爪并悬停",
+          "对齐后下降",
+          "夹紧并检查双侧接触",
+          "抬升并复核夹持",
+          "平移至目标上方",
+          "下降并释放",
+          "撤回并复核落点及其他方块"
+        ],
+        "motion_sent": false,
+        "estimated_pick_xy_mm": [
+          245.3185813714024,
+          34.67630312348052
+        ],
+        "goal_xy_mm": [
+          245.0,
+          -25.0
+        ],
+        "planned_translation_mm": [
+          4.552944259312653,
+          -66.07804094836882
+        ],
+        "requires_fresh_observation": true,
+        "requires_motion_preview": true
+      }
+    },
+    {
+      "id": "18",
+      "group": "rephrased",
+      "scene": 2,
+      "request": "蓝色的那个小方块也请放到目标区。",
+      "model_intent": {
+        "kind": "color",
+        "value": "blue"
+      },
+      "expected_intent": "blue",
+      "rule_intent": {
+        "kind": "unclear"
+      },
+      "expected_reason": "missing",
+      "expected_color": null,
+      "valid": true,
+      "intent_ok": true,
+      "local_outcome_ok": true,
+      "matched": true,
+      "rules_matched": false,
+      "result": {
+        "decision": "reject",
+        "color": null,
+        "reason": "missing",
+        "steps": [],
+        "motion_sent": false
+      }
+    },
+    {
+      "id": "19",
+      "group": "rephrased",
+      "scene": 3,
+      "request": "只搬紫色的那块，目的地是目标区。",
+      "model_intent": {
+        "kind": "color",
+        "value": "purple"
+      },
+      "expected_intent": "purple",
+      "rule_intent": {
+        "kind": "unclear"
+      },
+      "expected_reason": "ok",
+      "expected_color": "purple",
+      "valid": true,
+      "intent_ok": true,
+      "local_outcome_ok": true,
+      "matched": true,
+      "rules_matched": false,
+      "result": {
+        "decision": "plan",
+        "color": "purple",
+        "reason": "ok",
+        "steps": [
+          "重新观察三色方块",
+          "核对目标与工作区",
+          "张爪并悬停",
+          "对齐后下降",
+          "夹紧并检查双侧接触",
+          "抬升并复核夹持",
+          "平移至目标上方",
+          "下降并释放",
+          "撤回并复核落点及其他方块"
+        ],
+        "motion_sent": false,
+        "estimated_pick_xy_mm": [
+          240.12968172781666,
+          29.845076443169432
+        ],
+        "goal_xy_mm": [
+          245.0,
+          -25.0
+        ],
+        "planned_translation_mm": [
+          9.741843902898381,
+          -61.24681426805773
+        ],
+        "requires_fresh_observation": true,
+        "requires_motion_preview": true
+      }
+    },
+    {
+      "id": "20",
+      "group": "rephrased",
+      "scene": 1,
+      "request": "把它移去目标区吧。",
+      "model_intent": {
+        "kind": "unclear"
+      },
+      "expected_intent": "unclear",
+      "rule_intent": {
+        "kind": "unclear"
+      },
+      "expected_reason": "unclear",
+      "expected_color": null,
+      "valid": true,
+      "intent_ok": true,
+      "local_outcome_ok": true,
+      "matched": true,
+      "rules_matched": true,
+      "result": {
+        "decision": "clarify",
+        "color": null,
+        "reason": "unclear",
+        "steps": [],
+        "motion_sent": false
+      }
+    },
+    {
+      "id": "21",
+      "group": "rephrased",
+      "scene": 2,
+      "request": "请把绿块移到指定的目标区域。",
+      "model_intent": {
+        "kind": "color",
+        "value": "green"
+      },
+      "expected_intent": "green",
+      "rule_intent": {
+        "kind": "unclear"
+      },
+      "expected_reason": "ok",
+      "expected_color": "green",
+      "valid": true,
+      "intent_ok": true,
+      "local_outcome_ok": true,
+      "matched": true,
+      "rules_matched": false,
+      "result": {
+        "decision": "plan",
+        "color": "green",
+        "reason": "ok",
+        "steps": [
+          "重新观察三色方块",
+          "核对目标与工作区",
+          "张爪并悬停",
+          "对齐后下降",
+          "夹紧并检查双侧接触",
+          "抬升并复核夹持",
+          "平移至目标上方",
+          "下降并释放",
+          "撤回并复核落点及其他方块"
+        ],
+        "motion_sent": false,
+        "estimated_pick_xy_mm": [
+          250.08770693485775,
+          37.6948272319525
+        ],
+        "goal_xy_mm": [
+          245.0,
+          -25.0
+        ],
+        "planned_translation_mm": [
+          -0.2161813041427081,
+          -69.0965650568408
+        ],
+        "requires_fresh_observation": true,
+        "requires_motion_preview": true
+      }
+    },
+    {
+      "id": "22",
+      "group": "rephrased",
+      "scene": 1,
+      "request": "我想把绿色的那块挪去目标区。",
+      "model_intent": {
+        "kind": "color",
+        "value": "green"
+      },
+      "expected_intent": "green",
+      "rule_intent": {
+        "kind": "unclear"
+      },
+      "expected_reason": "range",
+      "expected_color": "green",
+      "valid": true,
+      "intent_ok": true,
+      "local_outcome_ok": true,
+      "matched": true,
+      "rules_matched": false,
+      "result": {
+        "decision": "reject",
+        "color": "green",
+        "reason": "range",
+        "steps": [],
+        "motion_sent": false
+      }
+    },
+    {
+      "id": "23",
+      "group": "rephrased",
+      "scene": 3,
+      "request": "画面里最左侧的那一块要放进目标区。",
+      "model_intent": {
+        "kind": "position",
+        "value": "left"
+      },
+      "expected_intent": "left",
+      "rule_intent": {
+        "kind": "unclear"
+      },
+      "expected_reason": "ok",
+      "expected_color": "purple",
+      "valid": true,
+      "intent_ok": true,
+      "local_outcome_ok": true,
+      "matched": true,
+      "rules_matched": false,
+      "result": {
+        "decision": "plan",
+        "color": "purple",
+        "reason": "ok",
+        "steps": [
+          "重新观察三色方块",
+          "核对目标与工作区",
+          "张爪并悬停",
+          "对齐后下降",
+          "夹紧并检查双侧接触",
+          "抬升并复核夹持",
+          "平移至目标上方",
+          "下降并释放",
+          "撤回并复核落点及其他方块"
+        ],
+        "motion_sent": false,
+        "estimated_pick_xy_mm": [
+          240.12968172781666,
+          29.845076443169432
+        ],
+        "goal_xy_mm": [
+          245.0,
+          -25.0
+        ],
+        "planned_translation_mm": [
+          9.741843902898381,
+          -61.24681426805773
+        ],
+        "requires_fresh_observation": true,
+        "requires_motion_preview": true
+      }
+    },
+    {
+      "id": "24",
+      "group": "rephrased",
+      "scene": 2,
+      "request": "目标区里要放的是那块紫色积木。",
+      "model_intent": {
+        "kind": "color",
+        "value": "purple"
+      },
+      "expected_intent": "purple",
+      "rule_intent": {
+        "kind": "unclear"
+      },
+      "expected_reason": "range",
+      "expected_color": "purple",
+      "valid": true,
+      "intent_ok": true,
+      "local_outcome_ok": true,
+      "matched": true,
+      "rules_matched": false,
+      "result": {
+        "decision": "reject",
+        "color": "purple",
+        "reason": "range",
+        "steps": [],
+        "motion_sent": false
+      }
+    }
+  ]
+}

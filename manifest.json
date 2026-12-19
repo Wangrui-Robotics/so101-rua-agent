@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "files": {
+    "docs/images/blocked.jpg": "671cd71ae134979922598b11fd2ec319b5b666f3a1417885e9a628d935065e0f",
+    "docs/images/carry.jpg": "ff2b30805a08014797d8c334d793194e70f793db86bf7e62f3e80e597ef195b9",
+    "docs/images/observe.jpg": "12c978e78255050f4a418fcd2b75497be7dff77e3b4d91be12b987dd5f411d6a",
+    "docs/images/placed.jpg": "94bb83d24c7bf2737421acfe89fb4e559fa14482f0892a0be615c085ff33e1e6",
+    "evidence/day14b-output/reference/llm_summary.json": "1845ff33ab166172314c0af95572b7262f4991d7385245e9f8b495cf9c33e71c",
+    "evidence/day23-output/reference/agent_summary.json": "6646e974bf55fed4dbcb08149f50f5e4283a41f32bceaf1e0f5957fe44bbe415",
+    "evidence/demo_summary.json": "cb0a2b8c59315287ef3ce2b4f40986c88eeb8b15e73681c5fff7fe2c3a67018b",
+    "evidence/project_summary.json": "2aba8b67e0f8b26335233192f1e00d7ba4893f44f7b89881e4d05f46ffbd71ae",
+    "evidence/recovery_audit.json": "b497a3e10638fe15c51687ebd78b6052a30330e11b0ba4556a258218d3fb151d",
+    "evidence/validation_summary.json": "8b4a3a926c45c6033c798e5a274fc1447026a38408af25949399d1566ef4c5ec",
+    "reports/demo.html": "d4f5129ce5c29ae16e0f9a2adcee2ceced32f91844cab67e06560e595a2f0ce6",
+    "reports/project.html": "9b8a034255da72b707d195abcc267f10a4194a09121cd6d2b6909aec668cbe4f",
+    "src/engine/day23_so101.py": "47952af7df13ded3f6ea3b3386863a861fee9e55f8d09c7b54e30777b17c5f5f",
+    "src/engine/day24_so101.py": "62464a0c40100a2f72978f07cbb6f67149c35a98a3e04ddcc20f9582e3f14474",
+    "src/engine/day25_so101.py": "0e141610339d659d58ac5cb4b8a7e1731244328d8cbc5ffa42b13cfb33a2d85b",
+    "src/engine/day26_so101.py": "6fe6891b3eb5fe92d59a299ea2cc241703f2a4d7184e6b1beabaaf8860fcc057"
+  }
+}

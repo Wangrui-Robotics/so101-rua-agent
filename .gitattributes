@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.jpg binary
+evidence/** -text
+src/engine/** -text
+reports/** -text

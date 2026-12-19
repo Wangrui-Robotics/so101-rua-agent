@@ -1,0 +1,74 @@
+{
+  "version": 28,
+  "mode": "simulation",
+  "passed": true,
+  "manifest_sha256": "d200c6bcd43900d365a55122c2eb644991d1232e2548bb5de564d7def6ff8034",
+  "api_calls": 0,
+  "instruction": "请把画面中间的方块搬到目标区。",
+  "intent": {
+    "kind": "position",
+    "value": "middle"
+  },
+  "verified_simulations": 2,
+  "history_batch": "20261219-092521-irvjmg9o",
+  "pair": [
+    {
+      "scene": 1,
+      "selector": "middle",
+      "order": [
+        "purple",
+        "green",
+        "red"
+      ],
+      "text": "请把画面中间的方块搬到目标区。",
+      "color": "green",
+      "decision": "allow",
+      "error": 0.7970035594725398,
+      "commands": [
+        "observe",
+        "hover",
+        "align",
+        "lower",
+        "grip",
+        "tighten",
+        "lift",
+        "carry1",
+        "carry2",
+        "place",
+        "loosen",
+        "open",
+        "withdraw",
+        "clear",
+        "final"
+      ],
+      "run": "20261219-095915-qnh0nalt",
+      "source_sha256": "1f632935a2bbe4317bef9fd6c1aba9aa40ddeac4168386acfd15a1feda17169e",
+      "camera_requests": 22
+    },
+    {
+      "scene": 2,
+      "selector": "middle",
+      "order": [
+        "green",
+        "red",
+        "purple"
+      ],
+      "text": "请把画面中间的方块搬到目标区。",
+      "color": "red",
+      "decision": "outside",
+      "error": null,
+      "commands": [
+        "observe"
+      ],
+      "run": "20261219-100025-t4mc449j",
+      "source_sha256": "6bc1edca747201a6076aa6c33c2760d8cbdf82ef4e34baf375a8faf7e9a3c00a",
+      "camera_requests": 4
+    }
+  ],
+  "pair_verified": true,
+  "history_count": 9,
+  "report_sha256": "d4f5129ce5c29ae16e0f9a2adcee2ceced32f91844cab67e06560e595a2f0ce6",
+  "placement_error_mm": 0.7970035594725398,
+  "within_5mm": true,
+  "blocked_only_observed": true
+}

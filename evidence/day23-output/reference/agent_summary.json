@@ -1,0 +1,196 @@
+{
+  "version": 23,
+  "scene": 1,
+  "model": "qwen3.8-flash",
+  "region": "beijing",
+  "instruction": "请把画面中间的方块搬到目标区。",
+  "calibration_run": "20261219-090131-4hc_rhv2",
+  "validation_sha256": "8b4a3a926c45c6033c798e5a274fc1447026a38408af25949399d1566ef4c5ec",
+  "correction_mm": [
+    -0.19641642594115183,
+    0.21261995680981727
+  ],
+  "script_sha256": "47952af7df13ded3f6ea3b3386863a861fee9e55f8d09c7b54e30777b17c5f5f",
+  "simulation_only": true,
+  "api_attempts": 1,
+  "sim_started": true,
+  "status": "ok",
+  "reason": "仿真抓放通过。请对照原始指令核对目标。",
+  "request_sha256": "79e25ea59d0883cabcffa87e8287f2eb471ff4419f52b8bb1ddbc4227ea2ecbf",
+  "intent": {
+    "kind": "position",
+    "value": "middle"
+  },
+  "returned_model": "qwen3.8-flash",
+  "usage": {
+    "prompt_tokens": 183,
+    "completion_tokens": 9,
+    "total_tokens": 192
+  },
+  "request_s": 0.512,
+  "result": {
+    "folder": "scene",
+    "pair": 1,
+    "instruction": "请把画面中间的方块搬到目标区。",
+    "selected": "green",
+    "task_id": "live",
+    "intent": {
+      "kind": "position",
+      "value": "middle"
+    },
+    "expected_color": "green",
+    "expected": "allow",
+    "decision": "allow",
+    "gate": {
+      "decision": "allow",
+      "color": "green",
+      "xy_mm": [
+        245.03841849784868,
+        34.767945009293555
+      ],
+      "eligible": "green",
+      "all_xy_mm": {
+        "red": [
+          301.94534073209263,
+          107.9421212440605
+        ],
+        "green": [
+          245.03841849784868,
+          34.767945009293555
+        ],
+        "purple": [
+          210.34711310619707,
+          -105.15971220820455
+        ]
+      },
+      "left_to_right": [
+        "purple",
+        "green",
+        "red"
+      ],
+      "raw_xy_mm": [
+        245.23483492378983,
+        34.55532505248374
+      ]
+    },
+    "commands": [
+      "observe",
+      "hover",
+      "align",
+      "lower",
+      "grip",
+      "tighten",
+      "lift",
+      "carry1",
+      "carry2",
+      "place",
+      "loosen",
+      "open",
+      "withdraw",
+      "clear",
+      "final"
+    ],
+    "status": "pass",
+    "stage": "final",
+    "reason": "",
+    "estimated_mm": [
+      245.03841849784868,
+      34.767945009293555
+    ],
+    "initial_xy_error_mm": 0.2352137319305938,
+    "checkpoints": 19,
+    "max_distractor_shift_mm": {
+      "red": 5.269740199764783e-10,
+      "purple": 5.269740199764783e-10
+    },
+    "minimum_lift_mm": 52.79361981376279,
+    "placement_error_mm": 0.8550252965699755,
+    "final_mm": [
+      244.1889482028211,
+      -24.72932816905436,
+      14.892244579783835
+    ],
+    "retry": false,
+    "within_5mm": true,
+    "original_stop": "",
+    "layout_check": {
+      "red": {
+        "planned_xy_mm": [
+          302,
+          108
+        ],
+        "observed_xy_mm": [
+          302.0,
+          108.0
+        ],
+        "offset_mm": 0.0,
+        "passed": true
+      },
+      "green": {
+        "planned_xy_mm": [
+          245,
+          35
+        ],
+        "observed_xy_mm": [
+          245.0,
+          35.0
+        ],
+        "offset_mm": 0.0,
+        "passed": true
+      },
+      "purple": {
+        "planned_xy_mm": [
+          210,
+          -105
+        ],
+        "observed_xy_mm": [
+          210.0,
+          -105.0
+        ],
+        "offset_mm": 0.0,
+        "passed": true
+      }
+    },
+    "hold_samples_mm": [
+      52.862022248140306,
+      52.84444763374485,
+      52.79361981376279
+    ],
+    "vision_errors_mm": {
+      "red": 0.07960895651416028,
+      "green": 0.2352137319305938,
+      "purple": 0.3820935722350659
+    },
+    "raw_target_error_mm": 0.5028749848421247,
+    "observed_centers_mm": {
+      "red": [
+        302.0,
+        108.0,
+        14.89224458139729
+      ],
+      "green": [
+        245.0,
+        35.0,
+        14.89224458139729
+      ],
+      "purple": [
+        210.0,
+        -105.0,
+        14.89224458139729
+      ]
+    },
+    "checks": {
+      "selected": true,
+      "grasp": true,
+      "carry": true,
+      "place": true,
+      "distractors": true
+    },
+    "camera": {
+      "requests": 22,
+      "retries": 0,
+      "restarted_before_motion": false,
+      "issues": []
+    }
+  }
+}

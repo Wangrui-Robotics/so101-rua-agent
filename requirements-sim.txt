@@ -1,0 +1,4 @@
+# Core simulation packages only. Offline review uses Python 3.11+ stdlib.
+mujoco==4.1.0
+numpy==2.5.5
+Pillow==13.0.0

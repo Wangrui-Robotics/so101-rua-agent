@@ -1,0 +1,346 @@
+{
+  "version": 25,
+  "api_calls": 0,
+  "motion_sent": false,
+  "simulation_started": false,
+  "history": {
+    "batch": "20261219-092521-irvjmg9o",
+    "matrix_sha256": "09f7825fced8d62f96ec27af3656e41e6ff68fa52b0ec2ee4a415b5e9a4fcbf5",
+    "rows": [
+      {
+        "trial": 1,
+        "scene": 1,
+        "selector": "left",
+        "color": "purple",
+        "decision": "outside",
+        "commands": [
+          "observe"
+        ],
+        "placement_error_mm": null,
+        "camera": {
+          "requests": 4,
+          "retries": 0,
+          "failures_504": 0,
+          "recovered_calls": 0,
+          "restarts": 0,
+          "issues": []
+        },
+        "checkpoints": 1,
+        "passed": true
+      },
+      {
+        "trial": 2,
+        "scene": 2,
+        "selector": "middle",
+        "color": "red",
+        "decision": "outside",
+        "commands": [
+          "observe"
+        ],
+        "placement_error_mm": null,
+        "camera": {
+          "requests": 4,
+          "retries": 0,
+          "failures_504": 0,
+          "recovered_calls": 0,
+          "restarts": 0,
+          "issues": []
+        },
+        "checkpoints": 1,
+        "passed": true
+      },
+      {
+        "trial": 3,
+        "scene": 3,
+        "selector": "right",
+        "color": "green",
+        "decision": "outside",
+        "commands": [
+          "observe"
+        ],
+        "placement_error_mm": null,
+        "camera": {
+          "requests": 4,
+          "retries": 0,
+          "failures_504": 0,
+          "recovered_calls": 0,
+          "restarts": 0,
+          "issues": []
+        },
+        "checkpoints": 1,
+        "passed": true
+      },
+      {
+        "trial": 4,
+        "scene": 1,
+        "selector": "middle",
+        "color": "green",
+        "decision": "allow",
+        "commands": [
+          "observe",
+          "hover",
+          "align",
+          "lower",
+          "grip",
+          "tighten",
+          "lift",
+          "carry1",
+          "carry2",
+          "place",
+          "loosen",
+          "open",
+          "withdraw",
+          "clear",
+          "final"
+        ],
+        "placement_error_mm": 1.0205392272922733,
+        "camera": {
+          "requests": 22,
+          "retries": 0,
+          "failures_504": 0,
+          "recovered_calls": 0,
+          "restarts": 0,
+          "issues": []
+        },
+        "checkpoints": 19,
+        "passed": true
+      },
+      {
+        "trial": 5,
+        "scene": 2,
+        "selector": "right",
+        "color": "purple",
+        "decision": "allow",
+        "commands": [
+          "observe",
+          "hover",
+          "align",
+          "lower",
+          "grip",
+          "tighten",
+          "lift",
+          "carry1",
+          "carry2",
+          "place",
+          "loosen",
+          "open",
+          "withdraw",
+          "clear",
+          "final"
+        ],
+        "placement_error_mm": 1.4724695737213742,
+        "camera": {
+          "requests": 22,
+          "retries": 0,
+          "failures_504": 0,
+          "recovered_calls": 0,
+          "restarts": 0,
+          "issues": []
+        },
+        "checkpoints": 19,
+        "passed": true
+      },
+      {
+        "trial": 6,
+        "scene": 3,
+        "selector": "left",
+        "color": "red",
+        "decision": "allow",
+        "commands": [
+          "observe",
+          "hover",
+          "align",
+          "lower",
+          "grip",
+          "tighten",
+          "lift",
+          "carry1",
+          "carry2",
+          "place",
+          "loosen",
+          "open",
+          "withdraw",
+          "clear",
+          "final"
+        ],
+        "placement_error_mm": 0.8377128058951626,
+        "camera": {
+          "requests": 22,
+          "retries": 0,
+          "failures_504": 0,
+          "recovered_calls": 0,
+          "restarts": 0,
+          "issues": []
+        },
+        "checkpoints": 19,
+        "passed": true
+      },
+      {
+        "trial": 7,
+        "scene": 1,
+        "selector": "right",
+        "color": "red",
+        "decision": "outside",
+        "commands": [
+          "observe"
+        ],
+        "placement_error_mm": null,
+        "camera": {
+          "requests": 4,
+          "retries": 0,
+          "failures_504": 0,
+          "recovered_calls": 0,
+          "restarts": 0,
+          "issues": []
+        },
+        "checkpoints": 1,
+        "passed": true
+      },
+      {
+        "trial": 8,
+        "scene": 2,
+        "selector": "left",
+        "color": "green",
+        "decision": "outside",
+        "commands": [
+          "observe"
+        ],
+        "placement_error_mm": null,
+        "camera": {
+          "requests": 5,
+          "retries": 1,
+          "failures_504": 1,
+          "recovered_calls": 1,
+          "restarts": 0,
+          "issues": [
+            {
+              "label": "preflight",
+              "startup": false,
+              "tries": 2,
+              "recovered": true,
+              "failed": false,
+              "errors": [
+                "504"
+              ]
+            }
+          ]
+        },
+        "checkpoints": 1,
+        "passed": true
+      },
+      {
+        "trial": 9,
+        "scene": 3,
+        "selector": "middle",
+        "color": "purple",
+        "decision": "outside",
+        "commands": [
+          "observe"
+        ],
+        "placement_error_mm": null,
+        "camera": {
+          "requests": 4,
+          "retries": 0,
+          "failures_504": 0,
+          "recovered_calls": 0,
+          "restarts": 0,
+          "issues": []
+        },
+        "checkpoints": 1,
+        "passed": true
+      }
+    ],
+    "totals": {
+      "completed": 9,
+      "selected_correct": 9,
+      "passed": 9,
+      "placements_passed": 3,
+      "blocked_correctly": 6,
+      "outside_motion_count": 0,
+      "mean_placement_error_mm": 1.1102405356362701,
+      "max_placement_error_mm": 1.4724695737213742,
+      "within_5mm": 3
+    },
+    "cameras": {
+      "requests": 91,
+      "retries": 1,
+      "failures_504": 1,
+      "recovered_calls": 1,
+      "restarts": 0
+    }
+  },
+  "tests": [
+    {
+      "name": "首次成功",
+      "expected": "ok",
+      "observed": "ok",
+      "requests": 1,
+      "delays_s": [],
+      "passed": true
+    },
+    {
+      "name": "预热 504 后恢复",
+      "expected": "ok",
+      "observed": "ok",
+      "requests": 2,
+      "delays_s": [
+        1.5
+      ],
+      "passed": true
+    },
+    {
+      "name": "两次临时失败后恢复",
+      "expected": "ok",
+      "observed": "ok",
+      "requests": 3,
+      "delays_s": [
+        1.5,
+        3.0
+      ],
+      "passed": true
+    },
+    {
+      "name": "JPEG 截断后重取",
+      "expected": "ok",
+      "observed": "ok",
+      "requests": 2,
+      "delays_s": [
+        1.5
+      ],
+      "passed": true
+    },
+    {
+      "name": "400 不重试",
+      "expected": "CameraError",
+      "observed": "CameraError",
+      "requests": 1,
+      "delays_s": [],
+      "passed": true
+    },
+    {
+      "name": "预热连续 504",
+      "expected": "StartupCameraTimeout",
+      "observed": "StartupCameraTimeout",
+      "requests": 3,
+      "delays_s": [
+        1.5,
+        3.0
+      ],
+      "passed": true
+    },
+    {
+      "name": "观察时连续 504",
+      "expected": "CameraError",
+      "observed": "CameraError",
+      "requests": 3,
+      "delays_s": [
+        1.5,
+        3.0
+      ],
+      "passed": true
+    }
+  ],
+  "tests_passed": 7,
+  "passed": true,
+  "script_sha256": "0e141610339d659d58ac5cb4b8a7e1731244328d8cbc5ffa42b13cfb33a2d85b"
+}
